@@ -1,0 +1,119 @@
+# AURORA v3.0.0 Shader Pack Language File
+# Creator: Made by Uddi
+
+profile.PERFORMANCE = Performance (Vega 3 Target)
+profile.BALANCED    = Balanced
+profile.CINEMATIC   = Cinematic
+
+screen.ATMOSPHERE      = Atmosphere, Fog & God Rays
+screen.LIGHTING        = Soft Shadows & Lighting
+screen.WATER           = Planar Reflections & Water
+screen.POST            = Bloom, Color & Post-FX
+screen.PERFORMANCE_OPT = Adaptive Performance
+screen.ABOUT           = About AURORA
+
+# Atmosphere, Fog & God Rays
+option.RAYLEIGH_INTENSITY = Rayleigh Scattering
+option.RAYLEIGH_INTENSITY.comment = Physically balanced single-scattering sky depth and sunrise/sunset warmth.
+option.MIE_INTENSITY = Mie Scattering (Sun Halo)
+option.MIE_INTENSITY.comment = Controls forward-scattered sunlight glow and atmospheric haze.
+option.FOG_QUALITY = Volumetric Fog Quality
+option.FOG_QUALITY.comment = Controls atmospheric mist and volumetric depth scattering.
+value.FOG_QUALITY.0 = Off (Horizon Fade Only)
+value.FOG_QUALITY.1 = Low (Fast Volumetric)
+value.FOG_QUALITY.2 = Medium (Rich Volumetric)
+value.FOG_QUALITY.3 = High (Cinematic Volumetric)
+option.FOG_DENSITY = Volumetric Fog Density
+option.FOG_DENSITY.comment = Adjusts overall valley mist, morning/evening fog, and atmospheric depth.
+option.GOD_RAYS = God Rays (Light Shafts)
+option.GOD_RAYS.comment = Toggle shadow-mapped sunlight shafts ON or OFF independently of volumetric fog.
+option.GOD_RAYS_INTENSITY = God Rays Intensity
+option.GOD_RAYS_INTENSITY.comment = Controls brightness of sunlit light shafts when God Rays are enabled.
+option.CLOUD_QUALITY = Cloud Quality
+value.CLOUD_QUALITY.0 = Off
+value.CLOUD_QUALITY.1 = Fast Procedural
+value.CLOUD_QUALITY.2 = Layered Procedural
+value.CLOUD_QUALITY.3 = Cinematic Lit
+
+# Lighting & Soft Shadows
+option.SHADOW_QUALITY = Soft Shadow Quality
+value.SHADOW_QUALITY.0 = Off
+value.SHADOW_QUALITY.1 = Fast Soft (6-Tap Vogel)
+value.SHADOW_QUALITY.2 = Smooth Soft (10-Tap Vogel)
+value.SHADOW_QUALITY.3 = Ultra Soft (16-Tap Vogel)
+option.SHADOW_SOFTNESS = Shadow Penumbra Softness
+option.SHADOW_SOFTNESS.comment = Adjusts blur radius of soft shadow edges.
+option.shadowMapResolution = Shadow Resolution
+value.shadowMapResolution.512  = 512 (Ultra Fast)
+value.shadowMapResolution.1024 = 1024 (Vega 3)
+value.shadowMapResolution.1536 = 1536 (Balanced)
+value.shadowMapResolution.2048 = 2048 (Cinematic)
+option.shadowDistance = Shadow Distance
+option.AO_QUALITY = Ambient Occlusion
+value.AO_QUALITY.0 = Off
+value.AO_QUALITY.1 = Fast (4 Samples)
+value.AO_QUALITY.2 = Medium (6 Samples)
+value.AO_QUALITY.3 = High (8 Samples)
+option.EMISSIVE_BOOST = Emissive & Torch Glow
+
+# Water, Planar Reflections & Caustics
+option.WATER_QUALITY = Water Surface Detail
+value.WATER_QUALITY.1 = Fast Waves
+value.WATER_QUALITY.2 = Detailed Waves
+value.WATER_QUALITY.3 = Cinematic Micro-Waves
+option.PLANAR_REFLECTIONS = Real-Time Planar Reflections
+option.PLANAR_REFLECTIONS.comment = Fast real-time planar mirror reflections on water with binary refinement and minimal GPU cost.
+value.PLANAR_REFLECTIONS.0 = Sky Only (Fastest)
+value.PLANAR_REFLECTIONS.1 = Fast Planar (Vega 3)
+value.PLANAR_REFLECTIONS.2 = Crisp Planar (Balanced)
+value.PLANAR_REFLECTIONS.3 = Ultra Planar (Cinematic)
+option.REFLECTION_INTENSITY = Reflection Clarity
+option.REFLECTION_INTENSITY.comment = Controls brightness and strength of real-time planar water reflections.
+option.WATER_CAUSTICS = Water Caustics
+value.WATER_CAUSTICS.0 = Off
+value.WATER_CAUSTICS.1 = Performance
+value.WATER_CAUSTICS.2 = Balanced
+value.WATER_CAUSTICS.3 = Cinematic
+option.CAUSTICS_INTENSITY = Caustics Brightness
+option.CAUSTICS_DISTANCE = Caustics View Distance
+
+# Post-Processing
+option.BLOOM_ENABLED = Cinematic Bloom
+option.BLOOM_ENABLED.comment = Soft dual-ring atmospheric glow around sun, sky, torches, and water highlights.
+option.BLOOM_STRENGTH = Bloom Strength
+option.SATURATION = Color Saturation
+option.SATURATION.comment = Balanced natural color saturation (0.94 prevents oversaturation).
+option.EXPOSURE = Exposure
+option.VIGNETTE_STRENGTH = Subtle Vignette
+option.FXAA_ENABLED = Anti-Aliasing (FXAA)
+
+# Adaptive Performance
+option.ADAPTIVE_QUALITY = Distance-Based Adaptive LOD
+value.ADAPTIVE_QUALITY.0 = Off
+value.ADAPTIVE_QUALITY.1 = On (Recommended)
+option.DIST_LOD_SCALE = Adaptive Distance Scale
+
+# About Screen (Tasteful Attribution)
+option.AURORA_INFO_1 = AURORA Shader v3.0.0
+option.AURORA_INFO_1.comment = Original Cinematic Minecraft Java Shader.
+value.AURORA_INFO_1.0 = Made by Uddi
+option.AURORA_INFO_2 = Target Hardware
+option.AURORA_INFO_2.comment = Engineered for AMD Radeon Vega 3 and low-end iGPUs.
+value.AURORA_INFO_2.0 = Optimized iGPU
+option.AURORA_INFO_3 = Philosophy
+option.AURORA_INFO_3.comment = Premium visuals. Minimal GPU overhead. Intelligent rendering.
+value.AURORA_INFO_3.0 = Cinematic & Fast
+option.PLANAR_REFLECTIONS=Real-time Reflections
+option.GROUND_REFLECTIONS=Ground Reflections
+value.GROUND_REFLECTIONS.0=Off
+value.GROUND_REFLECTIONS.1=Smooth blocks + rain
+value.GROUND_REFLECTIONS.2=All flat ground
+option.GROUND_REFLECTION_STRENGTH=Ground Reflection Strength
+option.GOD_RAYS=God Rays
+option.GOD_RAYS.comment=Sun shafts inside the volumetric fog. Needs shadows and fog quality above Off.
+option.FOG_QUALITY=Volumetric Fog
+value.FOG_QUALITY.0=Off
+value.FOG_QUALITY.1=6 steps
+value.FOG_QUALITY.2=10 steps
+value.FOG_QUALITY.3=16 steps
+option.SHADOW_SOFTNESS=Shadow Softness
